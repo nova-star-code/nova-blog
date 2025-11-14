@@ -1,0 +1,185 @@
+html, 
+body {
+    font-size: 16px;
+    font-family: "Nunito Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+@media (min-width: 768px) {
+    html, body {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 1024px) {
+    html, body {
+        font-size: 20px;
+    }
+}
+
+/* navigation section */
+.web-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.web-icon h1 {
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+nav {
+    margin-left: 0.75rem;
+    margin-right: 0.75rem;
+    margin-top: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+}
+
+ul a{
+    font-size: 0.9rem;
+    font-family: inherit;
+    text-decoration: none;
+    color: black;
+}
+
+@media (min-width: 768px) {
+    nav ul {
+        gap: 20px;
+    }
+    ul a {
+        font-size: 1.25rem;
+    }
+    .web-icon h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* article section  */
+.personal-pic{
+    width: 150px;
+    height: 130px;
+    border-radius: 50%;
+}
+.profile{
+    display: flex;
+    gap: 50px;
+}
+a{
+    color: inherit;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    /* remove top gap so header background can sit flush under the nav */
+    margin: 0 0.5rem 1rem 0.5rem;
+}
+
+@media (min-width: 768px) {
+    .grid-container{
+        margin: 0 1rem 1rem 1rem;
+        gap: 1rem;
+    }
+}
+.content-header{
+    color: white;
+    /* use a relative path from this CSS file to the images folder */
+    background-image: url(/images/computerh.jpg);
+    background-size: cover;
+    font-weight: bold;
+}
+.header-text{
+    padding: 2rem 1rem 1rem 1rem;
+}
+
+@media (min-width: 768px) {
+    .header-text{
+        padding: 5em 1.25em 1em 1.25em;
+    }
+}
+.article-img{
+    display: block;
+    margin: 0 auto;
+    width: 95%;
+    height: auto;
+}
+.blog{
+    margin-top: 2rem;
+}
+
+.blog-text{
+    padding: 1.5rem 1rem 1rem;
+}
+
+@media (min-width: 768px) {
+    .blog-text{
+        padding: 3em 2em 1.25em;
+    }
+}
+.blog-img{
+    display: block;
+    margin: 30px auto;
+    min-width: 800px;
+    height: 50%;
+}
+.text-underline{
+    text-decoration: underline;
+}
+.load-more-btn{
+    font-size: 1rem;
+    display: block;
+    margin: 0 auto;
+    border-style: none;
+    background-color: white;
+    border-bottom: 1px solid black;
+}
+
+/* footer section */
+footer{
+    margin-top: 2rem;
+    text-align: center;
+    padding: 1rem;
+    background-color: rgb(41, 34, 34);
+    color: white;
+}
+
+@media (min-width: 768px )and (max-width: 1023px) {
+    .grid-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .content-header{
+        grid-column: span 2; 
+    }
+}
+@media (min-width: 1024px) {
+    .grid-container{
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .content-header{
+        grid-column: span 3; 
+        height: 500px;
+    }
+
+    .article-blog{
+        padding: 2em 10em 2em 5em;
+    }
+
+    .header-text{
+        padding: 10em 20em 2em 2.5em;
+    }
+}
